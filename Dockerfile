@@ -1,4 +1,4 @@
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:24-slim@sha256:fa5cabedc252d00e6b4c456ea1eca0f96fd1b3e8067afeb8e30396d51b537c06
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:24-slim@sha256:4c031b75e543a83b562c3d52ab430cefac4f94e45cd2871b23e511e566b70ad8
 
 ENV NODE_ENV production
 
