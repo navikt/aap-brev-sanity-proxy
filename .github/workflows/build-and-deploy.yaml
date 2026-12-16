@@ -17,15 +17,15 @@ jobs:
       id-token: write
       packages: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           registry-url: https://npm.pkg.github.com
           cache: yarn
       - name: Enable Corepack
         run: corepack enable
-      - uses: actions/cache@v6
+      - uses: actions/cache@v6.1.0
         id: cache-node_modules
         with:
           path: node_modules
@@ -37,7 +37,7 @@ jobs:
         run: yarn test
       - name: Build
         run: yarn build
-      - uses: nais/docker-build-push@v0
+      - uses: nais/docker-build-push@v1.0.2
         id: docker-build-push
         with:
           team: aap
@@ -60,7 +60,7 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: nais/deploy/actions/deploy@v3
         env:
           PRINT_PAYLOAD: true
@@ -76,7 +76,7 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: nais/deploy/actions/deploy@v3
         env:
           PRINT_PAYLOAD: true
