@@ -36,6 +36,16 @@ const brevtypeTilSanityId = (brevtype: Brevtype) => {
       return 'bed17e63-6857-4da8-b923-e756d28a25ca';
     case Brevtype.FORVALTNINGSMELDING_KANT_I_KANT:
       return '39935b4a-a725-40e9-bfb2-892df37521e8';
+    case Brevtype.UTENLANDSOPPHOLD_AVSLAG:
+      return '1ec72be3-4cf6-46ab-af9f-33366ec7de9c';
+    case Brevtype.UTENLANDSOPPHOLD_INNVILGELSE:
+      return '112db0a9-9015-40aa-a305-8ac7ffaa1492';
+    case Brevtype.UTENLANDSOPPHOLD_DELVIS_INNVILGELSE:
+      return '443f54d0-7695-4b5c-818a-bccb436d5440';
+    case Brevtype.UTENLANDSOPPHOLD_ENDRET_INNVILGELSE:
+      return 'b3ae27d5-f4e3-41c8-9b54-ac00c290a4c7';
+    case Brevtype.UTENLANDSOPPHOLD_ENDRET_AVSLAG:
+      return '0d1262e7-0f7e-4d35-b86f-0ee31d3efa28';
     default:
       throw new Error(`Mangler mapping fra brevtype ${brevtype} til id`);
   }
